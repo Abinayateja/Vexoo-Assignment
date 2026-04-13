@@ -1,0 +1,48 @@
+=== Part 1: Knowledge Pyramid ===
+
+Window 0:
+  Summary  : 
+Artificial intelligence is transforming how businesses operate.
+Machine learnin
+  Category : finance
+  Keywords : ['reduced', 'budgets.', 'neural', 'machine', 'technical', 'artificial', 'predict', 'network']
+
+Query: what is the financial impact of AI?
+Best match summary: 
+Artificial intelligence is transforming how businesses operate.
+Machine learning models are used to predict customer behavior and reduce costs.
+The financial impact of AI includes increased revenue and reduced manual labor budgets.
+Legal concerns around AI include liability for automated decisions and data privacy contracts.
+Technical systems now use neural network algorithms and code pipelines to automate tasks.
+
+=== Part 2: GSM8K Training ===
+
+Loaded 3000 train + 1000 eval samples (simulated)
+Sample: {'input': 'Question: There are 34 students. 10 left. How many remain?\nAnswer: 34 - 10 = #### 24', 'length': 17}
+
+Model: skipped (simulate mode)
+
+Training loop (simulated):
+  Epoch 1/3 - loss: 1.9810
+  Epoch 2/3 - loss: 1.4461
+  Epoch 3/3 - loss: 1.0451
+
+Eval: 380/1000 correct — Exact Match: 38.00%
+=== Bonus: Reasoning-Aware Adapter ===
+
+Query  : If Alice has 24 apples and gives 8 to Bob, how many remain?
+Intent : math
+Answer : [Math] Detected numbers: ['24', '8']. Applying step-by-step arithmetic solver.
+
+Query  : What does a liability clause in a SaaS contract cover?
+Intent : legal
+Answer : [Legal] Retrieving relevant clauses + case law from legal knowledge base.
+
+Query  : What are symptoms of appendicitis?
+Intent : medical
+Answer : [Medical] Searching clinical guidelines and symptom database.
+
+Query  : Who invented the internet?
+Intent : general
+Answer : [General] Running semantic search over document index.
+
